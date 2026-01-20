@@ -1,0 +1,222 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: grey;
+}
+
+.pimage1 {
+    background-image: url("nice.jpg");
+    min-height: 100%;
+}
+
+.pimage2 {
+    background-image: url("2ndone.jpg");
+    min-height: 600px;
+}
+
+.pimage3 {
+    background-image: url("humannature.jpg");
+    min-height: 600px;
+}
+
+.pimage4 {
+    background-image: url("explore.jpg");
+    min-height: 600px;
+}
+
+.pimage5 {
+    background-image: url("wee2.jpg");
+    min-height: 600px;
+}
+
+.pimage1,
+.pimage2,
+.pimage3,
+.pimage4,
+.pimage5 {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.ptext {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: black;
+    font-size: 1.8rem;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+.textbg {
+    background-color: #313534;
+    color: white;
+    padding: 20px;
+}
+
+.section {
+    padding: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.section section-ui {
+    background-color: #f4f4f4;
+    color: #666;
+}
+
+.section h2 {
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.oneh2 {
+    background-color: grey;
+    text-transform: uppercase;
+    text-align: center;
+
+}
+
+.heading-nature {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: black;
+    /* gap: 10px; */
+}
+
+.box {
+    height: 250px;
+    width: 250px;
+    border: 2px solid black;
+    padding: 20px 0px 50px;
+    margin-top: 10px;
+}
+
+.heading-nature p {
+    font-size: 1rem;
+    text-transform: uppercase;
+    text-align: center;
+    color: gains;
+}
+
+.nature-image1 {
+    background-image: url("play.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image2 {
+    background-image: url("instincts.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image3 {
+    background-image: url("discipline.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image4 {
+    background-image: url("relatedness.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image5 {
+    background-image: url("asthetics.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image6 {
+    background-image: url("concept.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image7 {
+    background-image: url("growth.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image8 {
+    background-image: url("imaginations.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image9 {
+    background-image: url("knowledge.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+.nature-image10 {
+    background-image: url("emotions.jpg");
+    background-size: cover;
+    height: 250px;
+}
+
+img {
+    width: 250px;
+    height: 300px;
+    float: right;
+}
+
+.lastui {
+    background-color: darkgray;
+}
+
+.footpanel {
+    min-height: 500px;
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+ul p {
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+ul a {
+    font-size: 1rem;
+    display: block;
+    text-transform: capitalize;
+    text-align: center;
+}
+
+.pages {
+    height: 80px;
+    justify-content: center;
+    text-align: center;
+    color: black;
+    background-color: darkolivegreen;
+    padding-top: 35px;
+}
+
+.pages1 {
+    font-size: 1rem;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.pages2 {
+    font-size: 1rem;
+    text-transform: capitalize;
+    text-decoration: line-through;
+}
